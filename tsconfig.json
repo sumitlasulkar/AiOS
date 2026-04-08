@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/api/register-face/route.js", "app/api/verify-face/route.js", "app/api/agent/verify/route.js"  ],
   "exclude": ["node_modules"]
 }
